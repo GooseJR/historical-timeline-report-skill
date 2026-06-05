@@ -1,0 +1,1722 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>王安石生平时间线报告</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #1f2522;
+      --muted: #66716a;
+      --paper: #f7f3ea;
+      --panel: #fffdf8;
+      --line: #d9d0be;
+      --jade: #2f7a5b;
+      --jade-soft: #e5f2eb;
+      --cinnabar: #b94432;
+      --cinnabar-soft: #f8e5df;
+      --blue: #365f8b;
+      --blue-soft: #e8eef6;
+      --gold: #a77725;
+      --gold-soft: #f4ead6;
+      --shadow: 0 18px 50px rgba(31, 37, 34, 0.12);
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      font-family: "Songti SC", "Noto Serif SC", "Source Han Serif SC", Georgia, serif;
+      color: var(--ink);
+      background:
+        linear-gradient(90deg, rgba(47, 122, 91, 0.06) 0 1px, transparent 1px 100%),
+        linear-gradient(0deg, rgba(47, 122, 91, 0.05) 0 1px, transparent 1px 100%),
+        var(--paper);
+      background-size: 36px 36px;
+      letter-spacing: 0;
+    }
+
+    a {
+      color: var(--blue);
+      text-decoration-thickness: 1px;
+      text-underline-offset: 3px;
+    }
+
+    .page {
+      max-width: 1180px;
+      margin: 0 auto;
+      padding: 28px 20px 60px;
+    }
+
+    .hero {
+      display: grid;
+      grid-template-columns: minmax(0, 1.2fr) 310px;
+      gap: 24px;
+      align-items: stretch;
+      min-height: 430px;
+      border-bottom: 1px solid var(--line);
+      padding-bottom: 24px;
+    }
+
+    .hero-main {
+      display: grid;
+      align-content: end;
+      gap: 20px;
+      padding: 26px 0 8px;
+    }
+
+    .eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      width: fit-content;
+      padding: 7px 10px;
+      border: 1px solid rgba(185, 68, 50, 0.28);
+      background: rgba(248, 229, 223, 0.75);
+      color: #833123;
+      font-size: 14px;
+      line-height: 1.2;
+    }
+
+    h1 {
+      margin: 0;
+      font-size: clamp(46px, 8vw, 86px);
+      line-height: 0.95;
+      font-weight: 800;
+      letter-spacing: 0;
+    }
+
+    .subtitle {
+      max-width: 760px;
+      margin: 0;
+      font-size: 21px;
+      line-height: 1.65;
+      color: #323b36;
+    }
+
+    .key-facts {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 10px;
+    }
+
+    .fact {
+      min-height: 92px;
+      padding: 14px;
+      border: 1px solid var(--line);
+      background: rgba(255, 253, 248, 0.88);
+      box-shadow: 0 8px 28px rgba(31, 37, 34, 0.06);
+    }
+
+    .fact strong {
+      display: block;
+      font-size: 24px;
+      line-height: 1.2;
+      margin-bottom: 6px;
+    }
+
+    .fact span {
+      display: block;
+      color: var(--muted);
+      font-size: 13px;
+      line-height: 1.45;
+    }
+
+    .portrait {
+      position: relative;
+      overflow: hidden;
+      border: 1px solid var(--line);
+      background: #f0eadf;
+      min-height: 430px;
+      box-shadow: var(--shadow);
+    }
+
+    .portrait img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      object-position: center top;
+      display: block;
+      filter: contrast(0.96) saturate(0.92);
+    }
+
+    .portrait-note {
+      position: absolute;
+      left: 0;
+      right: 0;
+      bottom: 0;
+      padding: 11px 12px;
+      background: rgba(31, 37, 34, 0.78);
+      color: #fff;
+      font-size: 12px;
+      line-height: 1.45;
+    }
+
+    .section {
+      padding: 34px 0;
+      border-bottom: 1px solid var(--line);
+    }
+
+    .section h2 {
+      margin: 0 0 16px;
+      font-size: 28px;
+      line-height: 1.25;
+    }
+
+    .context-grid {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .context-card {
+      padding: 18px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      min-height: 180px;
+    }
+
+    .context-card h3 {
+      margin: 0 0 10px;
+      font-size: 18px;
+      line-height: 1.25;
+    }
+
+    .context-card p,
+    .note,
+    .source-list li {
+      margin: 0;
+      color: #404943;
+      line-height: 1.75;
+      font-size: 15px;
+    }
+
+    .context-card:nth-child(1) {
+      border-top: 5px solid var(--jade);
+    }
+
+    .context-card:nth-child(2) {
+      border-top: 5px solid var(--cinnabar);
+    }
+
+    .context-card:nth-child(3) {
+      border-top: 5px solid var(--blue);
+    }
+
+    .context-card:nth-child(4) {
+      border-top: 5px solid var(--gold);
+    }
+
+    .layout {
+      display: grid;
+      grid-template-columns: 270px minmax(0, 1fr);
+      gap: 26px;
+      align-items: start;
+    }
+
+    .control-panel {
+      position: sticky;
+      top: 18px;
+      padding: 16px;
+      border: 1px solid var(--line);
+      background: rgba(255, 253, 248, 0.93);
+      box-shadow: 0 12px 36px rgba(31, 37, 34, 0.08);
+    }
+
+    .control-panel h3 {
+      margin: 0 0 12px;
+      font-size: 18px;
+    }
+
+    .filters {
+      display: grid;
+      gap: 8px;
+    }
+
+    button {
+      appearance: none;
+      border: 1px solid var(--line);
+      background: #fffaf0;
+      color: var(--ink);
+      padding: 10px 11px;
+      font: inherit;
+      font-size: 14px;
+      text-align: left;
+      cursor: pointer;
+    }
+
+    button[aria-pressed="true"] {
+      border-color: var(--jade);
+      background: var(--jade-soft);
+      color: #194633;
+      font-weight: 700;
+    }
+
+    .legend {
+      display: grid;
+      gap: 8px;
+      margin-top: 18px;
+      font-size: 13px;
+      color: var(--muted);
+    }
+
+    .legend-row {
+      display: flex;
+      gap: 8px;
+      align-items: center;
+    }
+
+    .dot {
+      width: 11px;
+      height: 11px;
+      border-radius: 99px;
+      display: inline-block;
+      flex: 0 0 11px;
+    }
+
+    .dot.youth { background: var(--jade); }
+    .dot.office { background: var(--blue); }
+    .dot.reform { background: var(--cinnabar); }
+    .dot.late { background: var(--gold); }
+
+    .timeline {
+      position: relative;
+      display: grid;
+      gap: 16px;
+      padding-left: 26px;
+    }
+
+    .timeline::before {
+      content: "";
+      position: absolute;
+      left: 9px;
+      top: 8px;
+      bottom: 8px;
+      width: 2px;
+      background: linear-gradient(var(--jade), var(--blue), var(--cinnabar), var(--gold));
+    }
+
+    .event {
+      position: relative;
+      display: grid;
+      grid-template-columns: 104px minmax(0, 1fr);
+      gap: 16px;
+      padding: 18px;
+      border: 1px solid var(--line);
+      background: rgba(255, 253, 248, 0.94);
+      box-shadow: 0 8px 28px rgba(31, 37, 34, 0.05);
+    }
+
+    .event::before {
+      content: "";
+      position: absolute;
+      left: -23px;
+      top: 26px;
+      width: 14px;
+      height: 14px;
+      border-radius: 50%;
+      border: 3px solid var(--panel);
+      background: var(--jade);
+      box-shadow: 0 0 0 1px var(--line);
+    }
+
+    .event[data-phase="office"]::before { background: var(--blue); }
+    .event[data-phase="reform"]::before { background: var(--cinnabar); }
+    .event[data-phase="late"]::before { background: var(--gold); }
+
+    .event.is-hidden {
+      display: none;
+    }
+
+    .time {
+      display: grid;
+      align-content: start;
+      gap: 8px;
+      border-right: 1px solid var(--line);
+      padding-right: 14px;
+    }
+
+    .year {
+      font-size: 28px;
+      line-height: 1;
+      font-weight: 800;
+    }
+
+    .age {
+      width: fit-content;
+      padding: 5px 8px;
+      background: var(--blue-soft);
+      color: #254b72;
+      font-size: 13px;
+      line-height: 1.1;
+    }
+
+    .event h3 {
+      margin: 0 0 8px;
+      font-size: 21px;
+      line-height: 1.35;
+    }
+
+    .event p {
+      margin: 0 0 12px;
+      color: #3a443e;
+      line-height: 1.75;
+      font-size: 15px;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 7px;
+      align-items: center;
+    }
+
+    .tag {
+      padding: 5px 8px;
+      border: 1px solid var(--line);
+      background: #fff8eb;
+      color: #5b5141;
+      font-size: 12px;
+      line-height: 1;
+    }
+
+    .tag.place-tag {
+      cursor: pointer;
+      font-family: inherit;
+      font-weight: 700;
+      color: #254b72;
+      background: var(--blue-soft);
+      border-color: rgba(54, 95, 139, 0.28);
+    }
+
+    .tag.place-tag[aria-pressed="true"] {
+      color: #833123;
+      background: var(--cinnabar-soft);
+      border-color: rgba(185, 68, 50, 0.42);
+    }
+
+    .routes {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 18px;
+    }
+
+    .place {
+      position: relative;
+      min-height: 82px;
+      padding: 13px 10px;
+      border: 1px solid var(--line);
+      background: var(--panel);
+      text-align: center;
+      display: grid;
+      align-content: center;
+      gap: 5px;
+    }
+
+    .place strong {
+      font-size: 17px;
+    }
+
+    .place span {
+      font-size: 12px;
+      line-height: 1.35;
+      color: var(--muted);
+    }
+
+    .place:not(:last-child)::after {
+      content: ">";
+      position: absolute;
+      right: -9px;
+      top: 50%;
+      transform: translateY(-50%);
+      color: var(--gold);
+      font-weight: 800;
+      z-index: 2;
+    }
+
+    .geo-panel {
+      display: grid;
+      grid-template-columns: minmax(0, 1.7fr) minmax(280px, 0.9fr);
+      gap: 16px;
+      margin-top: 18px;
+      align-items: stretch;
+    }
+
+    .map-card,
+    .location-card {
+      border: 1px solid var(--line);
+      background: rgba(255, 253, 248, 0.92);
+      box-shadow: 0 12px 36px rgba(31, 37, 34, 0.07);
+    }
+
+    .map-card {
+      position: relative;
+      display: grid;
+      align-content: start;
+      overflow: hidden;
+    }
+
+    .map-title {
+      position: relative;
+      z-index: 2;
+      max-width: none;
+      padding: 12px 14px;
+      border: 1px solid rgba(185, 68, 50, 0.25);
+      border-width: 0 0 1px;
+      background: rgba(255, 253, 248, 0.84);
+    }
+
+    .map-title strong {
+      display: block;
+      font-size: 18px;
+      line-height: 1.25;
+      margin-bottom: 4px;
+    }
+
+    .map-title span {
+      display: block;
+      color: var(--muted);
+      font-size: 12px;
+      line-height: 1.5;
+    }
+
+    .song-map {
+      width: 100%;
+      height: auto;
+      aspect-ratio: 840 / 825;
+      display: block;
+      background:
+        radial-gradient(circle at 20% 20%, rgba(167, 119, 37, 0.12), transparent 34%),
+        radial-gradient(circle at 80% 68%, rgba(47, 122, 91, 0.10), transparent 38%),
+        #f8f0df;
+    }
+
+    .map-source-image {
+      opacity: 0.97;
+    }
+
+    .map-tools {
+      position: absolute;
+      left: 14px;
+      bottom: 14px;
+      z-index: 3;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+      padding: 8px;
+      border: 1px solid rgba(91, 81, 65, 0.2);
+      background: rgba(255, 253, 248, 0.9);
+      box-shadow: 0 8px 24px rgba(31, 37, 34, 0.12);
+    }
+
+    .map-tool {
+      width: 34px;
+      height: 34px;
+      padding: 0;
+      display: grid;
+      place-items: center;
+      font-size: 18px;
+      font-weight: 800;
+      line-height: 1;
+      text-align: center;
+    }
+
+    .map-reset {
+      width: 42px;
+      font-size: 13px;
+    }
+
+    .map-zoom-slider {
+      width: 128px;
+      accent-color: var(--jade);
+    }
+
+    .map-zoom-label {
+      min-width: 42px;
+      color: var(--muted);
+      font-size: 12px;
+      font-weight: 800;
+      text-align: right;
+    }
+
+    .song-map.is-pannable {
+      cursor: grab;
+      touch-action: none;
+    }
+
+    .song-map.is-panning {
+      cursor: grabbing;
+    }
+
+    .map-graticule {
+      stroke: rgba(91, 81, 65, 0.16);
+      stroke-width: 1;
+    }
+
+    .map-region {
+      fill: rgba(229, 242, 235, 0.48);
+      stroke: rgba(47, 122, 91, 0.34);
+      stroke-width: 1.4;
+    }
+
+    .map-song-territory {
+      fill: rgba(226, 237, 219, 0.72);
+      stroke: rgba(255, 255, 255, 0.94);
+      stroke-width: 4;
+      stroke-linejoin: round;
+      filter: drop-shadow(0 2px 0 rgba(91, 81, 65, 0.18));
+    }
+
+    .map-song-border {
+      fill: none;
+      stroke: rgba(91, 81, 65, 0.42);
+      stroke-width: 1.4;
+      stroke-dasharray: 8 6;
+      stroke-linejoin: round;
+    }
+
+    .map-neighbor {
+      fill: rgba(167, 119, 37, 0.16);
+      stroke: rgba(167, 119, 37, 0.32);
+      stroke-width: 1.2;
+      stroke-linejoin: round;
+    }
+
+    .map-coast {
+      fill: rgba(94, 122, 109, 0.62);
+      stroke: rgba(255, 255, 255, 0.86);
+      stroke-width: 3;
+      stroke-linejoin: round;
+    }
+
+    .map-water {
+      fill: none;
+      stroke: rgba(54, 95, 139, 0.58);
+      stroke-width: 2.4;
+      stroke-linecap: round;
+      stroke-dasharray: 1 7;
+    }
+
+    .map-lake {
+      fill: rgba(54, 95, 139, 0.18);
+      stroke: rgba(54, 95, 139, 0.48);
+      stroke-width: 1.5;
+    }
+
+    .map-state-label {
+      fill: rgba(112, 168, 158, 0.86);
+      font-size: 54px;
+      font-weight: 800;
+      paint-order: stroke;
+      stroke: rgba(248, 240, 223, 0.65);
+      stroke-width: 4px;
+      stroke-linejoin: round;
+    }
+
+    .map-water-label {
+      fill: rgba(54, 95, 139, 0.64);
+      font-size: 16px;
+      font-weight: 700;
+      paint-order: stroke;
+      stroke: rgba(248, 240, 223, 0.75);
+      stroke-width: 3px;
+      stroke-linejoin: round;
+    }
+
+    .map-note-label {
+      fill: rgba(91, 81, 65, 0.62);
+      font-size: 12px;
+      font-weight: 700;
+    }
+
+    .map-route {
+      fill: none;
+      stroke: rgba(185, 68, 50, 0.62);
+      stroke-width: 3.2;
+      stroke-linecap: round;
+      stroke-linejoin: round;
+      stroke-dasharray: 8 8;
+    }
+
+    .map-marker {
+      cursor: pointer;
+      outline: none;
+      pointer-events: all;
+    }
+
+    .map-marker circle:not(.marker-halo) {
+      fill: var(--panel);
+      stroke: var(--cinnabar);
+      stroke-width: 3;
+      transition: r 160ms ease, fill 160ms ease, stroke 160ms ease;
+    }
+
+    .map-marker .marker-halo {
+      fill: rgba(185, 68, 50, 0.16);
+      stroke: rgba(185, 68, 50, 0.32);
+      stroke-width: 1.5;
+      opacity: 0;
+    }
+
+    .map-marker text {
+      fill: var(--ink);
+      font-size: 24px;
+      font-weight: 800;
+      paint-order: stroke;
+      stroke: rgba(255, 253, 248, 0.86);
+      stroke-width: 5px;
+      stroke-linejoin: round;
+    }
+
+    .map-marker .marker-number {
+      font-size: 14px;
+      font-weight: 800;
+      stroke-width: 3px;
+    }
+
+    .map-marker[data-phase="office"] circle:not(.marker-halo) { stroke: var(--blue); }
+    .map-marker[data-phase="reform"] circle:not(.marker-halo) { stroke: var(--cinnabar); }
+    .map-marker[data-phase="late"] circle:not(.marker-halo) { stroke: var(--gold); }
+    .map-marker[data-phase="youth"] circle:not(.marker-halo) { stroke: var(--jade); }
+
+    .map-marker.is-active circle:not(.marker-halo),
+    .map-marker:focus circle:not(.marker-halo) {
+      fill: var(--cinnabar-soft);
+      r: 14;
+    }
+
+    .map-marker.is-active .marker-halo,
+    .map-marker:focus .marker-halo {
+      opacity: 1;
+    }
+
+    .map-marker.is-muted {
+      opacity: 0.42;
+    }
+
+    .location-card {
+      padding: 18px;
+      display: grid;
+      align-content: start;
+      gap: 14px;
+    }
+
+    .location-card h3 {
+      margin: 0;
+      font-size: 24px;
+      line-height: 1.25;
+    }
+
+    .location-card p {
+      margin: 0;
+      color: #3a443e;
+      line-height: 1.75;
+      font-size: 15px;
+    }
+
+    .location-meta {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .location-meta div {
+      padding: 10px;
+      border: 1px solid var(--line);
+      background: #fff8eb;
+    }
+
+    .location-meta strong,
+    .location-meta span {
+      display: block;
+    }
+
+    .location-meta strong {
+      font-size: 12px;
+      color: var(--muted);
+      margin-bottom: 4px;
+    }
+
+    .location-meta span {
+      font-size: 15px;
+      line-height: 1.35;
+    }
+
+    .location-actions {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 8px;
+    }
+
+    .location-actions button {
+      text-align: center;
+    }
+
+    .location-list {
+      display: grid;
+      grid-template-columns: repeat(7, minmax(0, 1fr));
+      gap: 8px;
+      margin-top: 12px;
+    }
+
+    .location-chip {
+      text-align: center;
+      min-height: 58px;
+      display: grid;
+      align-content: center;
+      gap: 4px;
+    }
+
+    .location-chip span {
+      display: block;
+      color: var(--muted);
+      font-size: 11px;
+      line-height: 1.25;
+    }
+
+    .event.is-geo-match {
+      border-color: rgba(185, 68, 50, 0.62);
+      background: #fff8ef;
+      box-shadow: 0 12px 34px rgba(185, 68, 50, 0.13);
+    }
+
+    .event.is-geo-muted:not(.is-hidden) {
+      opacity: 0.45;
+    }
+
+    .reading-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 14px;
+    }
+
+    .reading {
+      border: 1px solid var(--line);
+      background: var(--panel);
+      padding: 18px;
+    }
+
+    .reading h3 {
+      margin: 0 0 10px;
+      font-size: 18px;
+    }
+
+    .reading ul {
+      margin: 0;
+      padding-left: 18px;
+      color: #404943;
+      line-height: 1.75;
+      font-size: 15px;
+    }
+
+    .source-list {
+      margin: 0;
+      padding-left: 20px;
+    }
+
+    .footer-note {
+      margin-top: 18px;
+      padding: 14px;
+      border: 1px solid rgba(185, 68, 50, 0.25);
+      background: rgba(248, 229, 223, 0.55);
+      color: #5b3028;
+      line-height: 1.7;
+      font-size: 14px;
+    }
+
+    @media (max-width: 920px) {
+      .hero {
+        grid-template-columns: 1fr;
+        min-height: 0;
+      }
+
+      .portrait {
+        min-height: 360px;
+      }
+
+      .key-facts,
+      .context-grid,
+      .reading-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .geo-panel {
+        grid-template-columns: 1fr;
+      }
+
+      .location-list {
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+      }
+
+      .layout {
+        grid-template-columns: 1fr;
+      }
+
+      .control-panel {
+        position: static;
+      }
+
+      .routes {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+      }
+    }
+
+    @media (max-width: 620px) {
+      .page {
+        padding: 18px 14px 42px;
+      }
+
+      .hero {
+        gap: 12px;
+        padding-bottom: 14px;
+      }
+
+      .hero-main {
+        gap: 12px;
+        padding-top: 10px;
+      }
+
+      h1 {
+        font-size: 40px;
+      }
+
+      .subtitle {
+        font-size: 15.5px;
+        line-height: 1.52;
+      }
+
+      .context-grid,
+      .reading-grid,
+      .routes {
+        grid-template-columns: 1fr;
+      }
+
+      .geo-panel {
+        gap: 12px;
+      }
+
+      .map-card,
+      .song-map {
+        min-height: 340px;
+      }
+
+      .map-title {
+        max-width: none;
+      }
+
+      .map-tools {
+        left: 10px;
+        right: 10px;
+        bottom: 10px;
+        justify-content: center;
+        flex-wrap: wrap;
+      }
+
+      .map-zoom-slider {
+        width: min(132px, 38vw);
+      }
+
+      .location-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .location-meta,
+      .location-actions {
+        grid-template-columns: 1fr;
+      }
+
+      .key-facts {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+      }
+
+      .fact {
+        min-height: 74px;
+        padding: 10px;
+      }
+
+      .fact strong {
+        font-size: 19px;
+      }
+
+      .fact span {
+        font-size: 11px;
+        line-height: 1.35;
+      }
+
+      .portrait {
+        min-height: 218px;
+        max-height: 240px;
+      }
+
+      .event {
+        grid-template-columns: 1fr;
+      }
+
+      .time {
+        border-right: 0;
+        border-bottom: 1px solid var(--line);
+        padding: 0 0 12px;
+      }
+
+      .place:not(:last-child)::after {
+        content: "v";
+        right: 50%;
+        top: auto;
+        bottom: -13px;
+        transform: translateX(50%);
+      }
+    }
+  </style>
+</head>
+<body>
+  <main class="page">
+    <section class="hero" aria-label="报告摘要">
+      <div class="hero-main">
+        <div class="eyebrow">北宋政治家、思想家、文学家</div>
+        <h1>王安石<br>生平时间线</h1>
+        <p class="subtitle">从临川少年到熙宁变法的主导者，王安石的一生可以理解为一条路径：地方治理经验、中央财政压力、改革设计、政治反弹，以及晚年在江宁的退守。</p>
+        <div class="key-facts" aria-label="关键事实">
+          <div class="fact"><strong>1021-1086</strong><span>生卒年。年龄按实岁粗算，宋代虚岁记法可能多一到两岁。</span></div>
+          <div class="fact"><strong>临川</strong><span>今江西抚州临川一带，后世常称“临川先生”。</span></div>
+          <div class="fact"><strong>1042</strong><span>进士及第，约 21 岁，进入北宋文官体系。</span></div>
+          <div class="fact"><strong>1069</strong><span>任参知政事，约 48 岁，开始主持熙宁变法。</span></div>
+        </div>
+      </div>
+      <figure class="portrait">
+        <img src="assets/wang-anshi-study.png" alt="北宋士大夫书斋意象图">
+        <figcaption class="portrait-note">本地生成历史意象图，表现北宋士大夫书斋场景，不作为王安石真实肖像。Wikimedia 画像链接列于来源区作参考。</figcaption>
+      </figure>
+    </section>
+
+    <section class="section" aria-labelledby="background-title">
+      <h2 id="background-title">时代与个人背景</h2>
+      <div class="context-grid">
+        <article class="context-card">
+          <h3>家庭与早年</h3>
+          <p>王安石出身官宦家庭，幼年随父宦游，多见地方政务。这个经验后来影响他对基层财政、徭役、水利、教育和民生的判断。</p>
+        </article>
+        <article class="context-card">
+          <h3>北宋中期问题</h3>
+          <p>北宋中期面临财政支出扩大、边防压力、土地兼并、官僚体系膨胀等问题。王安石的改革不是单点政策，而是想重塑国家动员能力。</p>
+        </article>
+        <article class="context-card">
+          <h3>改革思路</h3>
+          <p>核心不是简单“加税”，而是让国家直接介入信贷、役法、水利、军政、教育和人才选拔，试图减少中间盘剥并提高财政与军事效率。</p>
+        </article>
+        <article class="context-card">
+          <h3>历史争议</h3>
+          <p>支持者看到富国强兵和制度创新，反对者批评扰民、执行失控、破坏祖宗法度。争议的焦点常常不在目标，而在方法、节奏和官僚执行。</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="route-title">
+      <h2 id="route-title">人生地理线索</h2>
+      <p class="note">这张图使用 Wikimedia Commons 的中文北宋 SVG 地图作为底图，原图包含北宋疆域、周边政权、主要州府和地理轮廓；王安石生平地点为本报告叠加的交互标注。“淮南判官”按扬州定位，“舒州”按今安徽潜山定位，未在原图直接出现的地点按现代位置近似落点。</p>
+      <div class="geo-panel" aria-label="王安石生平地点地图">
+        <div class="map-card">
+          <div class="map-title">
+            <strong>地点与事件的空间关系</strong>
+            <span>点击地图点或时间线中的地名可双向高亮；路线按生平叙述顺序连接，不代表实际旅行线路。</span>
+          </div>
+          <svg class="song-map" viewBox="0 0 840 825" role="img" aria-labelledby="map-svg-title map-svg-desc">
+            <title id="map-svg-title">王安石生平主要地点示意图</title>
+            <desc id="map-svg-desc">基于 Wikimedia Commons 中文北宋 SVG 地图的王安石生平地点示意图，显示临川、扬州、鄞县、舒州、常州、开封和江宁，并支持与时间线双向高亮。</desc>
+            <defs>
+              <filter id="map-paper-texture">
+                <feTurbulence type="fractalNoise" baseFrequency="0.018" numOctaves="3" seed="8"></feTurbulence>
+                <feColorMatrix type="saturate" values="0"></feColorMatrix>
+                <feComponentTransfer>
+                  <feFuncA type="table" tableValues="0 0.12"></feFuncA>
+                </feComponentTransfer>
+              </filter>
+            </defs>
+            <rect width="840" height="825" fill="#f8f0df"></rect>
+            <image class="map-source-image" href="assets/china-song-dynasty-zh.svg" x="0" y="0" width="840" height="825" preserveAspectRatio="xMidYMid meet"></image>
+            <rect width="840" height="825" filter="url(#map-paper-texture)" opacity="0.22"></rect>
+            <path id="geo-route" class="map-route" d=""></path>
+            <g id="geo-markers"></g>
+          </svg>
+          <div class="map-tools" aria-label="地图缩放控制">
+            <button type="button" class="map-tool" data-map-zoom="out" aria-label="缩小地图" title="缩小地图">-</button>
+            <input id="map-zoom-slider" class="map-zoom-slider" type="range" min="1" max="4" step="0.1" value="1" aria-label="地图缩放比例">
+            <button type="button" class="map-tool" data-map-zoom="in" aria-label="放大地图" title="放大地图">+</button>
+            <button type="button" class="map-tool map-reset" data-map-reset aria-label="复位地图" title="复位地图">1x</button>
+            <span id="map-zoom-label" class="map-zoom-label" aria-live="polite">100%</span>
+          </div>
+        </div>
+        <aside class="location-card" aria-live="polite">
+          <h3 id="location-title">全部地点</h3>
+          <p id="location-summary">王安石的生平路径从临川出发，经扬州、鄞县、舒州、常州等地方任职经验，最后在开封进入中央变法，又在江宁完成政治退场和晚年生活。</p>
+          <div class="location-meta">
+            <div><strong>今地对应</strong><span id="location-modern">底图叠加定位</span></div>
+            <div><strong>事件跨度</strong><span id="location-years">1021-1086</span></div>
+          </div>
+          <div class="location-actions">
+            <button type="button" data-location-filter="all" aria-pressed="true">全部地点</button>
+            <button type="button" data-location-filter="kaifeng" aria-pressed="false">只看开封</button>
+          </div>
+          <div class="location-list" id="location-list" aria-label="地点快捷选择"></div>
+        </aside>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="timeline-title">
+      <h2 id="timeline-title">生平时间线</h2>
+      <div class="layout">
+        <aside class="control-panel" aria-label="时间线筛选">
+          <h3>阶段筛选</h3>
+          <div class="filters">
+            <button type="button" data-filter="all" aria-pressed="true">全部阶段</button>
+            <button type="button" data-filter="youth" aria-pressed="false">早年与入仕</button>
+            <button type="button" data-filter="office" aria-pressed="false">地方到中央</button>
+            <button type="button" data-filter="reform" aria-pressed="false">熙宁变法</button>
+            <button type="button" data-filter="late" aria-pressed="false">退居与身后</button>
+          </div>
+          <div class="legend" aria-label="图例">
+            <div class="legend-row"><span class="dot youth"></span><span>早年与科举</span></div>
+            <div class="legend-row"><span class="dot office"></span><span>治理经验积累</span></div>
+            <div class="legend-row"><span class="dot reform"></span><span>改革高峰</span></div>
+            <div class="legend-row"><span class="dot late"></span><span>退居和历史影响</span></div>
+          </div>
+          <p class="footer-note">年龄用“事件年份 - 1021”估算。王安石生日在农历十一月，精确实岁在部分事件上会差 1 岁。</p>
+        </aside>
+
+        <div class="timeline" id="timeline">
+          <article class="event" data-phase="youth" data-location="linchuan">
+            <div class="time"><div class="year">1021</div><div class="age">0 岁</div></div>
+            <div>
+              <h3>出生于抚州临川一带</h3>
+              <p>王安石生于北宋真宗时期，籍贯为临川，今江西抚州一带。后世称他为“临川先生”，也与此有关。</p>
+              <div class="tags"><span class="tag">身份起点</span><span class="tag">江南士人</span><span class="tag">来源 S1 S2</span></div>
+            </div>
+          </article>
+
+          <article class="event" data-phase="youth" data-location="linchuan">
+            <div class="time"><div class="year">1030s</div><div class="age">少年</div></div>
+            <div>
+              <h3>随父宦游，接触地方社会</h3>
+              <p>王安石早年随父亲在地方任官流动，接触州县财政、基层治理与民生问题。这段经验解释了他后来为什么特别重视水利、役法、贷粮、学校和县级执行。</p>
+              <div class="tags"><span class="tag">地方观察</span><span class="tag">改革问题意识</span><span class="tag">来源 S3</span></div>
+            </div>
+          </article>
+
+          <article class="event" data-phase="youth" data-location="yangzhou">
+            <div class="time"><div class="year">1042</div><div class="age">约 21 岁</div></div>
+            <div>
+              <h3>进士及第，开启仕途</h3>
+              <p>王安石在宋仁宗庆历二年进士及第。科举成功让他进入文官体系，也给了他日后从地方实践走向中央设计的制度通道。</p>
+              <div class="tags"><span class="tag">科举</span><span class="tag">仁宗朝</span><span class="tag">来源 S1 S2</span></div>
+            </div>
+          </article>
+
+          <article class="event" data-phase="office" data-location="yinxian">
+            <div class="time"><div class="year">1047</div><div class="age">约 26 岁</div></div>
+            <div>
+              <h3>知鄞县，形成地方治理名声</h3>
+              <p>任鄞县知县期间，他修水利、理财政、兴学校，并以较强执行力处理基层问题。鄞县经验常被视为后来新法的地方样本之一。</p>
+              <div class="tags"><span class="tag">鄞县</span><span class="tag">水利与学校</span><span class="tag">来源 S3</span></div>
+            </div>
+          </article>
+
+          <article class="event" data-phase="office" data-location="shezhou">
+            <div class="time"><div class="year">1051</div><div class="age">约 30 岁</div></div>
+            <div>
+              <h3>通判舒州，继续积累州县经验</h3>
+              <p>从县级到州级幕职，王安石的政治视野继续扩大。他看到的问题不只是地方官个人清廉与否，而是制度如何分配成本、责任和利益。</p>
+              <div class="tags"><span class="tag">舒州</span><span class="tag">州县治理</span><span class="tag">来源 S3</span></div>
+            </div>
+          </article>
+
+          <article class="event" data-phase="office" data-location="changzhou">
+            <div class="time"><div class="year">1057</div><div class="age">约 36 岁</div></div>
+            <div>
+              <h3>知常州，地方官声继续上升</h3>
+              <p>王安石出知常州，后转入更接近中央财政和监察体系的职位。这个阶段的意义是，他从“能干地方官”逐步变成能提出全国性方案的政策人物。</p>
+              <div class="tags"><span class="tag">常州</span><span class="tag">地方政绩</span><span class="tag">来源 S3</span></div>
+            </div>
+          </article>
+
+          <article class="event" data-phase="office" data-location="kaifeng">
+            <div class="time"><div class="year">1058</div><div class="age">约 37 岁</div></div>
+            <div>
+              <h3>上万言书，提出系统改革判断</h3>
+              <p>他向宋仁宗上万言书，批评当时政治积弊，主张理财、用人、教育和行政体系要同时改革。这是熙宁变法之前最重要的思想预演。</p>
+              <div class="tags"><span class="tag">万言书</span><span class="tag">制度改革</span><span class="tag">来源 S1 S3</span></div>
+            </div>
+          </article>
+
+          <article class="event" data-phase="office" data-location="linchuan">
+            <div class="time"><div class="year">1063-1067</div><div class="age">约 42-46 岁</div></div>
+            <div>
+              <h3>辞召与守丧，政治声望仍在</h3>
+              <p>英宗时期多次征召，王安石并未立刻进入最高权力核心。这个停顿很关键，他没有在仁宗、英宗朝完成改革，而是在神宗即位后遇到愿意冒险的新君。</p>
+              <div class="tags"><span class="tag">政治等待</span><span class="tag">神宗前夜</span><span class="tag">来源 S3</span></div>
+            </div>
+          </article>
+
+          <article class="event" data-phase="office" data-location="kaifeng">
+            <div class="time"><div class="year">1068</div><div class="age">约 47 岁</div></div>
+            <div>
+              <h3>受宋神宗重用，进入改革核心</h3>
+              <p>宋神宗即位后召见王安石，两人围绕国家积弊和变法方向形成政治联盟。王安石的改革构想由此从奏议进入中央执行层。</p>
+              <div class="tags"><span class="tag">宋神宗</span><span class="tag">君臣联盟</span><span class="tag">来源 S1 S2</span></div>
+            </div>
+          </article>
+
+          <article class="event" data-phase="reform" data-location="kaifeng">
+            <div class="time"><div class="year">1069</div><div class="age">约 48 岁</div></div>
+            <div>
+              <h3>任参知政事，熙宁变法开始</h3>
+              <p>王安石被任命为参知政事，设置制置三司条例司，推动青苗法、均输法、农田水利法等政策。改革目标是扩大财政能力、减轻民间高利贷和豪强控制，并提升国家组织能力。</p>
+              <div class="tags"><span class="tag">参知政事</span><span class="tag">青苗法</span><span class="tag">农田水利法</span><span class="tag">来源 S2 S4</span></div>
+            </div>
+          </article>
+
+          <article class="event" data-phase="reform" data-location="kaifeng">
+            <div class="time"><div class="year">1070</div><div class="age">约 49 岁</div></div>
+            <div>
+              <h3>拜相，新法全面推进</h3>
+              <p>王安石进入宰执核心后，新法扩大到财政、役法、保甲、军事和教育领域。对支持者而言，这是富国强兵的制度工程；对反对者而言，这是对旧有秩序和地方社会的高压重组。</p>
+              <div class="tags"><span class="tag">宰相</span><span class="tag">募役法</span><span class="tag">保甲法</span><span class="tag">教育改革</span><span class="tag">来源 S2 S4</span></div>
+            </div>
+          </article>
+
+          <article class="event" data-phase="reform" data-location="kaifeng">
+            <div class="time"><div class="year">1071-1073</div><div class="age">约 50-52 岁</div></div>
+            <div>
+              <h3>改革进入执行深水区</h3>
+              <p>新法推进到州县层面后，政策效果高度依赖官僚执行。青苗、免役、保甲等制度在不同地区产生差异，改革也从理念争论转为执行成本和社会承受力争论。</p>
+              <div class="tags"><span class="tag">执行风险</span><span class="tag">地方差异</span><span class="tag">来源 S2 S4</span></div>
+            </div>
+          </article>
+
+          <article class="event" data-phase="reform" data-location="jiangning">
+            <div class="time"><div class="year">1074</div><div class="age">约 53 岁</div></div>
+            <div>
+              <h3>第一次罢相，出知江宁</h3>
+              <p>反对压力、灾荒背景和朝廷内部冲突叠加，王安石第一次离开相位，出知江宁府。改革没有因此立即结束，但主导者的政治主动权开始削弱。</p>
+              <div class="tags"><span class="tag">罢相</span><span class="tag">江宁</span><span class="tag">政治反弹</span><span class="tag">来源 S1 S2</span></div>
+            </div>
+          </article>
+
+          <article class="event" data-phase="reform" data-location="kaifeng">
+            <div class="time"><div class="year">1075</div><div class="age">约 54 岁</div></div>
+            <div>
+              <h3>复相，但改革联盟已经松动</h3>
+              <p>王安石短暂回到相位，但政治环境已经改变。新法的争议不再只是保守派反对，也包括执行变形、同盟分裂和皇帝信任的波动。</p>
+              <div class="tags"><span class="tag">复相</span><span class="tag">联盟裂痕</span><span class="tag">来源 S1 S2</span></div>
+            </div>
+          </article>
+
+          <article class="event" data-phase="late" data-location="jiangning">
+            <div class="time"><div class="year">1076</div><div class="age">约 55 岁</div></div>
+            <div>
+              <h3>再次罢相，退居江宁</h3>
+              <p>王安石第二次离开相位后基本退出最高决策。他在江宁生活、著述、交游，政治上不再是改革前线的操盘者。</p>
+              <div class="tags"><span class="tag">退居</span><span class="tag">江宁半山</span><span class="tag">来源 S1 S2</span></div>
+            </div>
+          </article>
+
+          <article class="event" data-phase="late" data-location="kaifeng">
+            <div class="time"><div class="year">1085</div><div class="age">约 64 岁</div></div>
+            <div>
+              <h3>神宗去世，新法遭到系统回撤</h3>
+              <p>宋神宗去世后，司马光等旧党人物重新掌权，许多新法被废止或回撤。对王安石而言，这意味着他最重要的政治工程进入失败和重估阶段。</p>
+              <div class="tags"><span class="tag">神宗去世</span><span class="tag">旧党复起</span><span class="tag">新法回撤</span><span class="tag">来源 S1 S4</span></div>
+            </div>
+          </article>
+
+          <article class="event" data-phase="late" data-location="jiangning">
+            <div class="time"><div class="year">1086</div><div class="age">约 64 岁</div></div>
+            <div>
+              <h3>逝世于江宁，历史评价长期分裂</h3>
+              <p>王安石去世。身后评价随党争、朝代和思想立场不断变化：他既是“唐宋八大家”之一，也是中国制度改革史上最具争议的政治人物之一。</p>
+              <div class="tags"><span class="tag">逝世</span><span class="tag">文学家</span><span class="tag">改革者</span><span class="tag">来源 S1 S2</span></div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="reading-title">
+      <h2 id="reading-title">读懂王安石的三个角度</h2>
+      <div class="reading-grid">
+        <article class="reading">
+          <h3>一、不要只看“变法成败”</h3>
+          <ul>
+            <li>他的问题意识来自地方治理和财政压力。</li>
+            <li>新法是一组联动政策，不是单一法令。</li>
+            <li>成败要分开看设计目标、执行质量和政治联盟。</li>
+          </ul>
+        </article>
+        <article class="reading">
+          <h3>二、把他放在北宋国家能力问题中</h3>
+          <ul>
+            <li>宋朝文治成熟，但军事和财政压力持续存在。</li>
+            <li>王安石试图让国家直接组织资源，减少地方豪强和中间环节影响。</li>
+            <li>这也让国家权力深入基层，引发强烈反弹。</li>
+          </ul>
+        </article>
+        <article class="reading">
+          <h3>三、同时看政治家与文学家</h3>
+          <ul>
+            <li>作为政治家，他留下改革争议。</li>
+            <li>作为文学家，他位列唐宋八大家，诗文风格峭拔清劲。</li>
+            <li>作为思想人物，他把经学、财政和治理技术联系起来。</li>
+          </ul>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" aria-labelledby="sources-title">
+      <h2 id="sources-title">主要来源</h2>
+      <ol class="source-list">
+        <li id="s1">S1. 《中国大百科全书》第三版网络版，<a href="https://www.zgbk.com/ecph/words?ID=50115&SiteID=1&Type=bkzyb">王安石</a>，用于核对生卒年、基本身份和历史定位。</li>
+        <li id="s2">S2. Encyclopaedia Britannica, <a href="https://www.britannica.com/biography/Wang-Anshi">Wang Anshi biography</a>，用于核对新法、神宗重用、政治起落和 1069-1076 年改革段落。</li>
+        <li id="s3">S3. 国立臺中教育大學图书馆资料页，<a href="https://lib.ntcu.edu.tw/data/4/107">王安石 1021~1086</a>，用于核对进士、地方任职、教育改革和江宁等时间点。</li>
+        <li id="s4">S4. 《中国大百科全书》第三版网络版，<a href="https://www.zgbk.com/ecph/words?Name=%E7%8E%8B%E5%AE%89%E7%9F%B3%E5%8F%98%E6%B3%95&SiteID=1&SourceID=23296&Type=bkzyb&subSourceType=000003000003000002">王安石变法</a> 与 <a href="https://www.zgbk.com/ecph/words?ID=23296&SiteID=1&Type=bkzyb">青苗法</a>，用于核对变法内容和政策性质。</li>
+        <li id="s5">S5. Wikimedia Commons, <a href="https://commons.wikimedia.org/wiki/File:Wang_Anshi.jpg">File: Wang Anshi.jpg</a>，用于参考传统画像；页面首屏使用本地生成历史意象图，不作为真实肖像。</li>
+        <li id="s6">S6. Wikimedia Commons, <a href="https://commons.wikimedia.org/wiki/File:China_-_Song_Dynasty-zh.svg">File: China - Song Dynasty-zh.svg</a>，中文北宋及周边地图，原作者 Kanguole，衍生版本 B. Jankuloski，CC BY-SA 4.0；本报告下载为本地底图并叠加王安石生平地点。</li>
+      </ol>
+      <p class="footer-note">本报告侧重生平脉络和事件因果，不把所有官职迁转逐条列出。若要做学术年谱，应继续核对《宋史》《王临川集》《续资治通鉴长编》和专门年谱。</p>
+    </section>
+  </main>
+
+  <script>
+    const locations = [
+      {
+        id: "linchuan",
+        name: "临川",
+        modern: "今江西抚州临川一带",
+        years: "1021；少年时期",
+        phase: "youth",
+        lon: 116.36,
+        lat: 27.95,
+        mapX: 584,
+        mapY: 548,
+        labelDx: -58,
+        labelDy: 28,
+        summary: "出生地与家族根基。王安石后世常被称为“临川先生”，早年经验也从这里和随父宦游展开。"
+      },
+      {
+        id: "yangzhou",
+        name: "扬州",
+        modern: "北宋淮南东路扬州",
+        years: "1042 后",
+        phase: "office",
+        lon: 119.42,
+        lat: 32.39,
+        mapX: 637,
+        mapY: 388,
+        labelDx: 14,
+        labelDy: -18,
+        summary: "进士及第后任签书淮南判官。这里的“淮南”按扬州定位，不是现代安徽淮南市。"
+      },
+      {
+        id: "yinxian",
+        name: "鄞县",
+        modern: "今浙江宁波鄞州一带",
+        years: "1047",
+        phase: "office",
+        lon: 121.55,
+        lat: 29.87,
+        mapX: 700,
+        mapY: 490,
+        labelDx: 14,
+        labelDy: 22,
+        summary: "地方治理实验地。知鄞县期间的水利、学校和贷谷经验，是理解后来新法的重要地方样本。"
+      },
+      {
+        id: "shezhou",
+        name: "舒州",
+        modern: "今安徽潜山一带",
+        years: "1051",
+        phase: "office",
+        lon: 116.58,
+        lat: 30.63,
+        mapX: 555,
+        mapY: 459,
+        labelDx: -58,
+        labelDy: 10,
+        summary: "通判舒州，继续观察州县财政、教育和民生。舒州按今安徽潜山定位。"
+      },
+      {
+        id: "changzhou",
+        name: "常州",
+        modern: "今江苏常州",
+        years: "1057",
+        phase: "office",
+        lon: 119.97,
+        lat: 31.81,
+        mapX: 648,
+        mapY: 413,
+        labelDx: 14,
+        labelDy: 28,
+        summary: "出知常州，地方官声继续上升，随后更接近中央财政和监察体系。"
+      },
+      {
+        id: "kaifeng",
+        name: "开封",
+        modern: "北宋东京，今河南开封",
+        years: "1058；1068-1075；1085",
+        phase: "reform",
+        lon: 114.31,
+        lat: 34.8,
+        mapX: 516,
+        mapY: 343,
+        labelDx: -68,
+        labelDy: -12,
+        summary: "中央政治核心。万言书、神宗重用、参知政事、拜相和新法推行都要放在东京开封的中枢政治环境中理解。"
+      },
+      {
+        id: "jiangning",
+        name: "江宁",
+        modern: "今江苏南京",
+        years: "1074；1076；1086",
+        phase: "late",
+        lon: 118.8,
+        lat: 32.06,
+        mapX: 616,
+        mapY: 420,
+        labelDx: 16,
+        labelDy: 26,
+        summary: "罢相后的退居地和去世地。江宁把王安石从改革操盘者转入晚年著述与历史评价阶段。"
+      }
+    ];
+
+    const svgNS = "http://www.w3.org/2000/svg";
+    const phaseButtons = Array.from(document.querySelectorAll("[data-filter]"));
+    const events = Array.from(document.querySelectorAll(".event"));
+    const mapSvg = document.querySelector(".song-map");
+    const markerLayer = document.querySelector("#geo-markers");
+    const routePath = document.querySelector("#geo-route");
+    const locationList = document.querySelector("#location-list");
+    const locationTitle = document.querySelector("#location-title");
+    const locationSummary = document.querySelector("#location-summary");
+    const locationModern = document.querySelector("#location-modern");
+    const locationYears = document.querySelector("#location-years");
+    const zoomSlider = document.querySelector("#map-zoom-slider");
+    const zoomLabel = document.querySelector("#map-zoom-label");
+    const resetMapButton = document.querySelector("[data-map-reset]");
+
+    let activePhase = "all";
+    let activeLocation = "all";
+    let mapZoom = 1;
+    let mapCenter = { x: 420, y: 412.5 };
+    let panStart = null;
+
+    const mapExtent = {
+      x: 0,
+      y: 0,
+      width: 840,
+      height: 825,
+      minZoom: 1,
+      maxZoom: 4
+    };
+
+    function projectPoint(location) {
+      return { x: location.mapX, y: location.mapY };
+    }
+
+    function clamp(value, min, max) {
+      return Math.min(Math.max(value, min), max);
+    }
+
+    function currentViewBox() {
+      const [x, y, width, height] = mapSvg.getAttribute("viewBox").split(/\s+/).map(Number);
+      return { x, y, width, height };
+    }
+
+    function updateZoomControls() {
+      const percent = `${Math.round(mapZoom * 100)}%`;
+      zoomSlider.value = mapZoom.toFixed(1);
+      zoomSlider.setAttribute("aria-valuetext", percent);
+      zoomLabel.textContent = percent;
+      mapSvg.classList.toggle("is-pannable", mapZoom > 1.01);
+    }
+
+    function setMapViewFromBox(x, y, zoom) {
+      mapZoom = clamp(Number(zoom), mapExtent.minZoom, mapExtent.maxZoom);
+      const width = mapExtent.width / mapZoom;
+      const height = mapExtent.height / mapZoom;
+      const maxX = mapExtent.x + mapExtent.width - width;
+      const maxY = mapExtent.y + mapExtent.height - height;
+      const nextX = clamp(x, mapExtent.x, Math.max(mapExtent.x, maxX));
+      const nextY = clamp(y, mapExtent.y, Math.max(mapExtent.y, maxY));
+      mapCenter = { x: nextX + width / 2, y: nextY + height / 2 };
+      mapSvg.setAttribute("viewBox", `${nextX.toFixed(2)} ${nextY.toFixed(2)} ${width.toFixed(2)} ${height.toFixed(2)}`);
+      updateZoomControls();
+    }
+
+    function setMapView(zoom, center = mapCenter) {
+      const nextZoom = clamp(Number(zoom), mapExtent.minZoom, mapExtent.maxZoom);
+      const width = mapExtent.width / nextZoom;
+      const height = mapExtent.height / nextZoom;
+      setMapViewFromBox(center.x - width / 2, center.y - height / 2, nextZoom);
+    }
+
+    function zoomMapTo(zoom, anchorEvent = null) {
+      const nextZoom = clamp(Number(zoom), mapExtent.minZoom, mapExtent.maxZoom);
+      if (!anchorEvent) {
+        setMapView(nextZoom);
+        return;
+      }
+
+      const rect = mapSvg.getBoundingClientRect();
+      const before = currentViewBox();
+      const ratioX = clamp((anchorEvent.clientX - rect.left) / rect.width, 0, 1);
+      const ratioY = clamp((anchorEvent.clientY - rect.top) / rect.height, 0, 1);
+      const anchorX = before.x + ratioX * before.width;
+      const anchorY = before.y + ratioY * before.height;
+      const nextWidth = mapExtent.width / nextZoom;
+      const nextHeight = mapExtent.height / nextZoom;
+      setMapViewFromBox(anchorX - ratioX * nextWidth, anchorY - ratioY * nextHeight, nextZoom);
+    }
+
+    function centerMapOnLocation(locationId) {
+      const location = locations.find((item) => item.id === locationId);
+      if (!location) return;
+      setMapView(mapZoom, { x: location.mapX, y: location.mapY });
+    }
+
+    function eventHasLocation(event, locationId) {
+      return (event.dataset.location || "").split(/\s+/).includes(locationId);
+    }
+
+    function updateLocationCard(locationId) {
+      const location = locations.find((item) => item.id === locationId);
+      if (!location) {
+        locationTitle.textContent = "全部地点";
+        locationSummary.textContent = "王安石的生平路径从临川出发，经扬州、鄞县、舒州、常州等地方任职经验，最后在开封进入中央变法，又在江宁完成政治退场和晚年生活。";
+        locationModern.textContent = "底图叠加定位";
+        locationYears.textContent = "1021-1086";
+        return;
+      }
+      locationTitle.textContent = location.name;
+      locationSummary.textContent = location.summary;
+      locationModern.textContent = location.modern;
+      locationYears.textContent = location.years;
+    }
+
+    function applyFilters() {
+      phaseButtons.forEach((item) => {
+        item.setAttribute("aria-pressed", String(item.dataset.filter === activePhase));
+      });
+
+      Array.from(document.querySelectorAll("[data-location-filter]")).forEach((item) => {
+        item.setAttribute("aria-pressed", String(item.dataset.locationFilter === activeLocation));
+      });
+
+      Array.from(document.querySelectorAll(".map-marker")).forEach((marker) => {
+        marker.classList.toggle("is-active", marker.dataset.location === activeLocation);
+        marker.classList.toggle("is-muted", activeLocation !== "all" && marker.dataset.location !== activeLocation);
+      });
+
+      events.forEach((event) => {
+        const phaseMatch = activePhase === "all" || event.dataset.phase === activePhase;
+        const locationMatch = activeLocation === "all" || eventHasLocation(event, activeLocation);
+        event.classList.toggle("is-hidden", !phaseMatch);
+        event.classList.toggle("is-geo-match", activeLocation !== "all" && phaseMatch && locationMatch);
+        event.classList.toggle("is-geo-muted", activeLocation !== "all" && phaseMatch && !locationMatch);
+      });
+
+      updateLocationCard(activeLocation);
+    }
+
+    function selectLocation(locationId, options = {}) {
+      activeLocation = locationId;
+      if (options.centerMap && locationId !== "all") {
+        centerMapOnLocation(locationId);
+      }
+      applyFilters();
+    }
+
+    function revealMap() {
+      const panel = document.querySelector(".geo-panel");
+      if (panel) {
+        panel.scrollIntoView({ behavior: "auto", block: "center" });
+      }
+    }
+
+    function buildMap() {
+      const routeOrder = ["linchuan", "yangzhou", "yinxian", "shezhou", "changzhou", "kaifeng", "jiangning"];
+      const routePoints = routeOrder
+        .map((id) => locations.find((item) => item.id === id))
+        .filter(Boolean)
+        .map(projectPoint);
+      routePath.setAttribute("d", routePoints.map((point, index) => `${index === 0 ? "M" : "L"} ${point.x.toFixed(1)} ${point.y.toFixed(1)}`).join(" "));
+
+      locations.forEach((location, index) => {
+        const point = projectPoint(location);
+        const marker = document.createElementNS(svgNS, "g");
+        marker.setAttribute("class", "map-marker");
+        marker.setAttribute("data-location", location.id);
+        marker.setAttribute("data-phase", location.phase);
+        marker.setAttribute("role", "button");
+        marker.setAttribute("tabindex", "0");
+        marker.setAttribute("aria-label", `${location.name}，${location.modern}，${location.years}`);
+
+        const halo = document.createElementNS(svgNS, "circle");
+        halo.setAttribute("class", "marker-halo");
+        halo.setAttribute("cx", point.x.toFixed(1));
+        halo.setAttribute("cy", point.y.toFixed(1));
+        halo.setAttribute("r", "22");
+
+        const circle = document.createElementNS(svgNS, "circle");
+        circle.setAttribute("cx", point.x.toFixed(1));
+        circle.setAttribute("cy", point.y.toFixed(1));
+        circle.setAttribute("r", "10");
+        circle.setAttribute("data-location-filter", location.id);
+
+        const number = document.createElementNS(svgNS, "text");
+        number.setAttribute("class", "marker-number");
+        number.setAttribute("x", point.x.toFixed(1));
+        number.setAttribute("y", (point.y + 4).toFixed(1));
+        number.setAttribute("text-anchor", "middle");
+        number.setAttribute("font-size", "11");
+        number.setAttribute("data-location-filter", location.id);
+        number.textContent = String(index + 1);
+
+        const label = document.createElementNS(svgNS, "text");
+        label.setAttribute("x", (point.x + location.labelDx).toFixed(1));
+        label.setAttribute("y", (point.y + location.labelDy).toFixed(1));
+        label.setAttribute("data-location-filter", location.id);
+        label.textContent = location.name;
+
+        marker.append(halo, circle, number, label);
+        marker.addEventListener("click", (event) => {
+          event.stopPropagation();
+          selectLocation(location.id);
+        });
+        marker.addEventListener("keydown", (event) => {
+          if (event.key === "Enter" || event.key === " ") {
+            event.preventDefault();
+            selectLocation(location.id);
+          }
+        });
+        markerLayer.append(marker);
+      });
+
+      locations.forEach((location) => {
+        const chip = document.createElement("button");
+        chip.type = "button";
+        chip.className = "location-chip";
+        chip.dataset.locationFilter = location.id;
+        chip.setAttribute("aria-pressed", "false");
+        chip.innerHTML = `${location.name}<span>${location.years}</span>`;
+        locationList.append(chip);
+      });
+    }
+
+    function buildTimelinePlaceButtons() {
+      events.forEach((event) => {
+        const tags = event.querySelector(".tags");
+        if (!tags) return;
+        const locationIds = (event.dataset.location || "").split(/\s+/).filter(Boolean);
+        locationIds.forEach((locationId) => {
+          const location = locations.find((item) => item.id === locationId);
+          if (!location) return;
+          const button = document.createElement("button");
+          button.type = "button";
+          button.className = "tag place-tag";
+          button.dataset.locationFilter = location.id;
+          button.setAttribute("aria-pressed", "false");
+          button.textContent = location.name;
+          tags.append(button);
+        });
+      });
+    }
+
+    phaseButtons.forEach((button) => {
+      button.addEventListener("click", () => {
+        activePhase = button.dataset.filter;
+        applyFilters();
+      });
+    });
+
+    document.addEventListener("click", (event) => {
+      const control = event.target.closest("[data-location-filter]");
+      if (!control) return;
+      const fromMapMarker = Boolean(control.closest(".map-marker"));
+      selectLocation(control.dataset.locationFilter, { centerMap: !fromMapMarker });
+      if (control.classList.contains("place-tag")) {
+        revealMap();
+      }
+    });
+
+    document.querySelectorAll("[data-map-zoom]").forEach((button) => {
+      button.addEventListener("click", () => {
+        const direction = button.dataset.mapZoom === "in" ? 1 : -1;
+        setMapView(mapZoom + direction * 0.35);
+      });
+    });
+
+    zoomSlider.addEventListener("input", () => {
+      setMapView(Number(zoomSlider.value));
+    });
+
+    resetMapButton.addEventListener("click", () => {
+      setMapView(1, { x: mapExtent.width / 2, y: mapExtent.height / 2 });
+    });
+
+    mapSvg.addEventListener("wheel", (event) => {
+      event.preventDefault();
+      const direction = event.deltaY < 0 ? 1 : -1;
+      zoomMapTo(mapZoom + direction * 0.25, event);
+    }, { passive: false });
+
+    mapSvg.addEventListener("dblclick", (event) => {
+      if (event.target.closest(".map-marker")) return;
+      event.preventDefault();
+      zoomMapTo(mapZoom < 2.5 ? mapZoom + 0.65 : 1, event);
+    });
+
+    mapSvg.addEventListener("pointerdown", (event) => {
+      if (mapZoom <= 1.01 || event.target.closest(".map-marker")) return;
+      if (event.pointerType === "mouse" && event.button !== 0) return;
+      panStart = {
+        clientX: event.clientX,
+        clientY: event.clientY,
+        viewBox: currentViewBox()
+      };
+      mapSvg.classList.add("is-panning");
+      mapSvg.setPointerCapture(event.pointerId);
+      event.preventDefault();
+    });
+
+    mapSvg.addEventListener("pointermove", (event) => {
+      if (!panStart) return;
+      const rect = mapSvg.getBoundingClientRect();
+      const dx = (event.clientX - panStart.clientX) / rect.width * panStart.viewBox.width;
+      const dy = (event.clientY - panStart.clientY) / rect.height * panStart.viewBox.height;
+      setMapViewFromBox(panStart.viewBox.x - dx, panStart.viewBox.y - dy, mapZoom);
+    });
+
+    function endMapPan(event) {
+      if (!panStart) return;
+      panStart = null;
+      mapSvg.classList.remove("is-panning");
+      if (mapSvg.hasPointerCapture(event.pointerId)) {
+        mapSvg.releasePointerCapture(event.pointerId);
+      }
+    }
+
+    mapSvg.addEventListener("pointerup", endMapPan);
+    mapSvg.addEventListener("pointercancel", endMapPan);
+    mapSvg.addEventListener("lostpointercapture", () => {
+      panStart = null;
+      mapSvg.classList.remove("is-panning");
+    });
+
+    buildMap();
+    buildTimelinePlaceButtons();
+    setMapView(1, { x: mapExtent.width / 2, y: mapExtent.height / 2 });
+    applyFilters();
+  </script>
+</body>
+</html>
