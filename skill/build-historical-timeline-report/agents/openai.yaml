@@ -1,4 +1,4 @@
 interface:
   display_name: "历史人物时间线报告"
   short_description: "生成带可靠来源互动地图和清晰年表的历史人物HTML报告"
-  default_prompt: "Use $build-historical-timeline-report to create a sourced HTML timeline report for a historical figure."
+  default_prompt: "Use $build-historical-timeline-report 给一位历史人物创建有来源支撑的互动 HTML 生平时间线报告。"

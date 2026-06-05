@@ -1,4 +1,4 @@
-# Historical Timeline Report Skill
+# 历史人物时间线报告 Skill
 
 一个用于生成历史人物生平时间线 HTML 报告的 Codex Skill，并附带王安石报告示例。
 

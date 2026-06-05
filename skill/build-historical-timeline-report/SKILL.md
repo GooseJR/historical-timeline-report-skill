@@ -1,85 +1,85 @@
 ---
 name: build-historical-timeline-report
 description: >-
-  Create sourced biographical timeline reports for historical figures as polished local HTML artifacts. Use when the user asks for a person's life, biography, chronology, 生平, 年谱, 大事记, timeline, historical report, or an interactive HTML report with ages, context, places, maps, citations, and visual QA.
+  为历史人物创建有来源支撑的生平时间线 HTML 报告。适用于用户要求了解某人的生平、年谱、大事记、人物传记、chronology、timeline、历史报告，或要求生成包含年龄、时代背景、地点、地图、引用来源和可视化验收的互动 HTML 报告。
 ---
 
-# Build Historical Timeline Report
+# 历史人物时间线报告
 
-## Goal
+## 目标
 
-Build a reusable, source-backed HTML report that helps a reader understand a historical figure's life through time, age, context, events, places, and uncertainty. Prefer a usable artifact over an inline essay when the user asks for a report, timeline, HTML, map, or clear presentation.
+生成一个可复用、来源可靠、可本地打开的 HTML 报告，让读者通过时间、年龄、背景、事件、地点和不确定性理解一位历史人物。用户要求报告、时间线、HTML、地图或清晰呈现时，优先交付可用 artifact，而不是只写一段普通文章。
 
-## Workflow
+## 工作流程
 
-1. Define scope.
-   - Identify the person, language, expected depth, output format, and whether the user wants an artifact.
-   - If the person has multiple names, eras, calendars, or disputed identity, state the working identity early.
-   - Use exact dates when possible. Explain age calculation when birth month/day or calendar conversion matters.
+1. 明确范围。
+   - 确认人物、语言、深度、输出格式，以及用户是否需要可打开的文件。
+   - 如果人物有多个姓名、称号、时代、历法或身份争议，先说明本报告采用的工作身份。
+   - 能给精确日期就给精确日期。出生月日或历法转换影响年龄时，要解释年龄计算方式。
 
-2. Gather and rank sources.
-   - Browse for current source pages unless the user provides sufficient materials.
-   - Prefer primary texts, official museum/archive/encyclopedia entries, university pages, reputable reference works, and clearly attributed scholarly material.
-   - For premodern figures, expect uncertainty. Separate firmly attested facts from later anecdotes, legends, and interpretive claims.
-   - Save source URLs and short notes on what each source supports.
+2. 收集并分级来源。
+   - 除非用户已经提供足够材料，否则需要联网查证当前可用来源。
+   - 优先使用原始文本、官方博物馆或档案、权威百科、大学资料页、可核验的学术材料和署名清楚的参考资料。
+   - 对古代人物要预期存在不确定性。把可信事实、后世传说、逸闻和解释性判断分开。
+   - 保存来源 URL，并记录每个来源支撑了哪些事实。
 
-3. Extract a chronological dataset.
-   - Build event rows with at least: year or date, age, location, phase, event title, concise explanation, context, and source IDs.
-   - Include background events when they explain the person's choices, such as dynasty change, court faction, war, exile, reform, religious movement, patronage, or intellectual context.
-   - Do not list every minor office or publication unless the report is explicitly a full scholarly chronology.
+3. 提取时间线数据。
+   - 每条事件至少包含：年份或日期、年龄、地点、阶段、事件标题、简要解释、背景意义和来源 ID。
+   - 加入必要的时代背景，例如王朝更替、党争、战争、流放、改革、宗教运动、赞助关系或思想环境。
+   - 除非用户明确要完整学术年谱，否则不要逐条堆砌所有小官职、小作品或低影响事件。
 
-4. Map places.
-   - Create a place table with historical name, modern equivalent, approximate coordinates or map position, years, and why the place matters.
-   - For place-name ambiguity, explain the assumption in a note.
-   - Prefer a real historical SVG map when available, especially from Wikimedia Commons or another source with clear licensing. If no suitable historical map exists, use a modern base map or a carefully labeled schematic.
-   - Cite map authors, source page, license, and any modifications. Download local map assets when the final artifact should work offline.
+4. 整理地点和地图。
+   - 建立地点表：历史地名、现代对应地、大致坐标或地图位置、相关年份、地点意义。
+   - 地名有歧义时，在地图附近说明采用的定位假设。
+   - 用户关心地理时，优先寻找真实历史 SVG 地图，尤其是 Wikimedia Commons 或其他授权清楚的素材。如果没有合适历史地图，再使用现代地图或明确标注为示意图的自绘底图。
+   - 地图素材需要写明作者、来源页、授权协议和修改方式。希望报告离线可用时，把地图下载到本地资产目录。
 
-5. Build the HTML report.
-   - Use a first-screen report, not a landing page.
-   - Include: title/summary, key facts, historical background, geographic section, timeline, reading guide, and source list.
-   - Keep the visual style calm and knowledge-focused. Make dense information scannable with restrained cards, tables, timelines, and clear hierarchy.
-   - Label generated or illustrative imagery as illustration, not portrait evidence.
+5. 构建 HTML 报告。
+   - 第一屏就是报告内容，不做营销式落地页。
+   - 建议包含：标题摘要、关键事实、时代与个人背景、地理线索、生平时间线、阅读提示和来源清单。
+   - 视觉风格保持安静、知识型、适合扫描。用克制的卡片、表格、时间线和清晰层级组织信息。
+   - 生成图或意象图必须标注为插图，不得暗示为真实肖像证据。
 
-6. Add interactivity when useful.
-   - Timeline phase filters should hide/show events without losing context.
-   - Map markers and timeline place buttons should be bidirectional: clicking either highlights the matching location and events.
-   - Add map zoom controls for HTML reports with maps: zoom in, zoom out, reset, slider, wheel zoom, and drag pan when zoomed.
-   - If the map uses an SVG `viewBox`, implement zoom by changing the `viewBox` so base map, route, and markers stay aligned.
-   - When a timeline place is clicked while zoomed, keep zoom level but center the map on that place.
+6. 添加必要交互。
+   - 时间线阶段筛选应能隐藏或显示事件，同时不破坏整体脉络。
+   - 地图点和时间线地点按钮应双向联动：点击任一侧，都要高亮对应地点和事件。
+   - 带地图的 HTML 报告默认加入缩放控件：放大、缩小、复位、滑杆、滚轮缩放，以及放大后的拖拽平移。
+   - 如果地图使用 SVG `viewBox`，通过修改 `viewBox` 实现缩放，保证底图、路线和标记始终对齐。
+   - 放大状态下点击时间线地点时，保留当前缩放比例，但把地图视野移动到对应地点。
 
-7. Verify before delivery.
-   - Run static checks such as HTML parser and JavaScript syntax checks.
-   - Start a local HTTP server if browser security prevents direct file testing.
-   - Use Browser or Playwright for visual QA after frontend changes: verify the map loads, markers render, timeline clicks highlight map points, map clicks highlight events, zoom/reset/pan work, and mobile layout has no horizontal overflow.
-   - Stop any local server before final response.
+7. 交付前验收。
+   - 运行静态检查，例如 HTML 解析和 JavaScript 语法检查。
+   - 如果浏览器安全限制本地资源加载，就启动临时本地 HTTP 服务测试。
+   - 前端改动后使用 Browser 或 Playwright 做视觉验收：地图加载、标记渲染、时间线点击高亮地图、地图点击高亮事件、缩放/复位/拖拽可用、移动端无横向溢出。
+   - 最终回复前停止本地测试服务。
 
-## HTML Artifact Requirements
+## HTML 产物要求
 
-- Keep assets next to the report, usually under `reports/assets/`.
-- Use accessible controls: `button`, `input[type=range]`, `aria-label`, `aria-pressed`, and `aria-live` where appropriate.
-- Avoid hiding key explanations inside tooltips only.
-- Ensure mobile text and controls do not overflow their containers.
-- Put map assumptions near the map, not only in a source appendix.
-- Include a source list with IDs, links, and what each source was used to verify.
+- 资产文件放在报告旁边，通常使用 `reports/assets/` 或示例目录下的 `assets/`。
+- 控件要可访问：使用 `button`、`input[type=range]`、`aria-label`、`aria-pressed` 和 `aria-live` 等语义。
+- 不要把关键解释只藏在 tooltip 里。
+- 移动端文字和控件不能溢出容器。
+- 地图假设应写在地图附近，而不是只放在来源附录。
+- 来源清单要包含 ID、链接，以及每个来源用于核对的内容。
 
-## Timeline Quality Rules
+## 时间线质量规则
 
-- Make ages explicit and understandable. For approximate ages, write `约 N 岁` or the equivalent in the report language.
-- Divide life into meaningful phases rather than arbitrary equal chunks.
-- Explain why events matter, not only what happened.
-- Include political, social, intellectual, religious, or geographic background when it changes interpretation.
-- Mark disputed, legendary, or approximate items clearly.
-- Do not invent dates, offices, works, locations, or causal claims. If source evidence is thin, say so.
+- 年龄必须清楚。估算年龄写成“约 N 岁”。
+- 按人物人生和时代变化划分阶段，不要机械平均切段。
+- 每个事件要说明“为什么重要”，不只写“发生了什么”。
+- 当政治、社会、思想、宗教或地理背景影响解释时，要把背景写出来。
+- 对争议、传说和近似日期明确标注。
+- 不编造日期、官职、作品、地点或因果关系。证据薄弱时直接说明。
 
-## Map Quality Rules
+## 地图质量规则
 
-- Prefer historical map assets over hand-drawn shapes when the user cares about geography.
-- If using Wikimedia Commons or similar, keep the source page URL and license in the report.
-- Put points in the map's actual coordinate system when using a fixed SVG base map. Use known map labels as anchors when exact geospatial projection is unknown.
-- Do not present approximate overlays as official historical borders.
-- For routes, state whether lines show narrative sequence rather than actual travel.
-- Provide fallback text if a place cannot be confidently located.
+- 用户重视地理时，优先使用历史地图资产，不要只手画粗略轮廓。
+- 使用 Wikimedia Commons 等素材时，报告必须保留来源页 URL 和授权信息。
+- 固定 SVG 底图应把点放在该 SVG 的实际坐标系里。无法确认投影时，使用底图已知城市标签作为校准锚点。
+- 不要把近似叠加标成官方历史疆域。
+- 路线线条要说明是叙事顺序，不一定代表真实旅行路线。
+- 地点无法可靠定位时，提供文字说明或退回到区域级定位。
 
-## Delivery
+## 交付
 
-When finished, give the absolute path to the report and a concise verification summary. Mention any unresolved uncertainty, skipped checks, or source limitations.
+完成后给出报告的绝对路径和简短验收摘要。若仍有未解决的不确定性、未运行的检查或来源限制，需要明确说明。
